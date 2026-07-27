@@ -1,2 +1,2 @@
 # GIT-GITHUB
-This is me Kartikey Shukla learning about Git and Github
+This is me Kartikey Shukla learning about Git and Github.
